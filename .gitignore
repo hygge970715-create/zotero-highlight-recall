@@ -1,0 +1,22 @@
+# Generated output — DO NOT COMMIT (contains private highlight data)
+highlights.md
+lit-recall-output/
+*.sqlite
+
+# launchd runtime logs
+launchd.out.log
+launchd.err.log
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Editor
+.vscode/
+.idea/
+*.swp
